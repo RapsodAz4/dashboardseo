@@ -14,6 +14,7 @@ const Sidebar = ({ isOpen, toggleSidebar }) => { // Receive isOpen and toggleSid
     { to: '/settings', name: 'Settings', iconName: 'Settings' },
     { to: '/charts-reports', name: 'Charts & Reports', iconName: 'BarChart' },
     { to: '/seo-tools', name: 'SEO Tools', iconName: 'Search' },
+    { to: '/calendar', name: 'Calendar', iconName: 'Calendar' },
   ];
 
   return (

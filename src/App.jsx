@@ -8,6 +8,7 @@ import LoginPage from './pages/LoginPage';
 import AddUserPage from './pages/AddUserPage'; // Import AddUserPage
 import ChartsReportsPage from './pages/ChartsReportsPage'; // Import ChartsReportsPage
 import SEOToolsPage from './pages/SEOToolsPage'; // Import SEOToolsPage
+import CalendarPage from './pages/CalendarPage'; // Import CalendarPage
 import { useNavigate } from 'react-router-dom'; // Import useNavigate
 import PrivateRoute from './components/PrivateRoute'; // Import PrivateRoute
 
@@ -53,6 +54,7 @@ function App() {
                 <Route path="settings" element={<SettingsPage />} />
                 <Route path="charts-reports" element={<ChartsReportsPage />} /> {/* Add route for ChartsReportsPage */}
                 <Route path="seo-tools" element={<SEOToolsPage />} /> {/* Add route for SEOToolsPage */}
+                <Route path="calendar" element={<CalendarPage />} /> {/* Add route for CalendarPage */}
                 {/* Add more routes here as needed */}
               </Routes>
             </MainLayout>
